@@ -47,3 +47,4 @@ The UI and functions of the app is inspired from
 
 - WeChat mini Program - [Material Programe](https://github.com/lacus87/fgo)
 - iOS app - [Guda](https://apps.apple.com/sg/app/guda/id1229055088)
+- [fgo-calc](https://github.com/pikaball/fgo-calc) informed the bond solver's algorithm

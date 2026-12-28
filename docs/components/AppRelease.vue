@@ -38,7 +38,7 @@
               </td>
               <td style="text-wrap: nowrap">
                 <a
-                  :href="proxy(asset.browser_download_url)"
+                  :href="proxyDownload(asset.browser_download_url)"
                   target="_blank"
                   rel="noreferrer"
                   >{{ lang == 'zh' ? '代理' : 'Proxy' }}</a
@@ -55,6 +55,8 @@
 
 <script lang="ts">
 import { defineComponent } from 'vue'
+
+const workerHost = 'https://worker.chaldea.center'
 
 declare global {
   interface Window {
@@ -131,9 +133,7 @@ export default defineComponent({
       }
 
       fetch(
-        this.proxy(
-          'https://api.github.com/repos/chaldea-center/chaldea/releases'
-        )
+        `${workerHost}/proxy/github/api/repos/chaldea-center/chaldea/releases`
       )
         .then((response) => response.json())
         .then((data) => {
@@ -152,11 +152,10 @@ export default defineComponent({
           this.msg = error
         })
     },
-    proxy(url: string) {
-      if (url.startsWith('http')) {
-        url = url.split('://', 2)[1]
-      }
-      return 'https://worker-cn.chaldea.center/proxy/github/' + url
+    proxyDownload(url: string) {
+      return url.startsWith('https://github.com/')
+        ? `${workerHost}/proxy/raw/${url.slice('https://'.length)}`
+        : url
     },
   },
 })

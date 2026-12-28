@@ -45,3 +45,4 @@ Chaldea 是一款用于[Fate/Grand Order](https://www.fate-go.jp)/[命运-冠位
 
 - 微信小程序 - [素材规划](https://github.com/lacus87/fgo)
 - iOS 应用 - [Guda](https://apps.apple.com/sg/app/guda/id1229055088)
+- [fgo-calc](https://github.com/pikaball/fgo-calc) 为羁绊求解器的算法提供参考

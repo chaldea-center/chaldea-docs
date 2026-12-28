@@ -135,9 +135,9 @@ sudo apt-get install appindicator3-0.1 libappindicator3-dev
 
 最新稳定版下载地址:
 
-- Android: <https://worker-cn.chaldea.center/releases/latest/android>
-- Windows: <https://worker-cn.chaldea.center/releases/latest/windows>
-- Linux: <https://worker-cn.chaldea.center/releases/latest/linux>
+- Android: <https://worker.chaldea.center/releases/latest/android>
+- Windows: <https://worker.chaldea.center/releases/latest/windows>
+- Linux: <https://worker.chaldea.center/releases/latest/linux>
 
 <AppRelease lang="zh"/>
 

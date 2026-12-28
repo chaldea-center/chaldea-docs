@@ -8,11 +8,8 @@ If this project is helpful to you and want to support it, you can:
 - [Donate](#donate)
 
 ::: tip Support
-This project is **open-source, always FREE and no-AD**. However, a certain amount of funds are still needed to cover the expenses of servers, CDN and domains. Currently all are paid by developer except some donations.
-
-We sincerely welcome and greatly appreciate your support towards our project, which will be used to cover project expenses.
-
-We may consider to add ADs in the future.
+This project is **open-source and free to use**. Mobile builds include ads to help cover server, CDN and domain costs; remaining costs are paid by the developer except some donations.
+Ads can be adjusted in Settings → Privacy & Data → Ads. See the [Privacy Policy](./privacy) and [Third-party SDK List](./third-party-sdks). Web and desktop builds currently show no ads.
 :::
 
 > Please leave a message to let me know that's donated for Chaldea.

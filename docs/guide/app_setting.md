@@ -120,6 +120,16 @@ There are 2 similar settings:
   - Tab Sorting: sorting plan, skill, np and other tabs as you like
   - Priority Tagging: servant priority P1~P5, just label them with text to help you remember
 
+### Privacy & Data / Ads
+
+Settings → Privacy & Data manages optional processing such as personalized ads, crash diagnostics and product analytics, as well as account deletion and consent withdrawal; ad-related options are under the Ads page there.
+
+- Ads are shown on mobile only (Android GitHub APK, Google Play, iOS) depending on version, channel, remote configuration and authorization; Web and desktop builds currently show no ads
+- Ad requests require accepting optional processing in the Privacy Policy
+- Ad-related options can be adjusted in Settings → Privacy & Data → Ads; available options vary by version, channel and configuration
+- On iOS, the Ads page shows the ATT tracking authorization status and can request it
+- Inappropriate ads can be reported from the Ads page, which opens the feedback page
+
 ## APP Auto Upgrade
 
 Inside `About Chaldea`, you can turn on app auto upgrade. It will detect updates and jump to download link.

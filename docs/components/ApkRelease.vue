@@ -192,7 +192,7 @@ export default defineComponent({
                     ).substring(1),
               link: 'https://static.atlasacademy.io/apk/' + file.fileName,
               link_proxy:
-                'https://worker-cn.chaldea.center/proxy/apk/' + file.fileName,
+                'https://worker.chaldea.center/proxy/apk/' + file.fileName,
             })
           }
 
