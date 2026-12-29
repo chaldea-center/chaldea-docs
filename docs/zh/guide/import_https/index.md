@@ -8,6 +8,7 @@
 - [Stream-iOS](./stream.md): 国服/台服 iOS 抓包教程
 - [mitmproxy 版教程-PC](./mitmproxy.md): Android 配合 mitmproxy(PC)教程
 - [mitmproxy 版教程(MuMu 12)-PC](./mitmproxy_mumu12.md): MuMu 12 模拟器配合 mitmproxy(PC) 自动抓包脚本教程
+- [mitmproxy 版教程(MuMu 12 / Android 15)-PC](./mitmproxy_mumu12_Android15.md): 安卓 15 实例的补充说明，v2.1 需要手动注入证书
 - [Charles 版教程-PC](./charles.md): Android/iOS 配合 Charles(PC)教程
 - [Quantumult X-iOS](./quantumultx.md): 国服&台服 iOS 抓包（付费 app）
 - 其他

@@ -8,6 +8,7 @@
 - [Stream-iOS](./stream.md): iOS only, CN/TW
 - [mitmproxy-PC](./mitmproxy.md): Android/iOS with mitmproxy(PC)
 - [mitmproxy Tutorial (MuMu 12) - Windows](./mitmproxy_mumu12.md): Automated capture script for the MuMu 12 emulator using mitmproxy (Windows only, CN/TW)
+- [mitmproxy Tutorial (MuMu 12 / Android 15) - Windows](./mitmproxy_mumu12_Android15.md): Manual certificate injection for Android 15 instances
 - [Charles-PC](./charles.md): Android/iOS with Charles(PC)
 - Other Tips
   - [Transfer Data](./transfer_data.md): Keep JP/NA account data in multiple clients
