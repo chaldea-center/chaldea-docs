@@ -31,6 +31,10 @@ export const sidebarZh: DefaultTheme.Sidebar = {
             { text: 'Stream-iOS', link: 'stream' },
             { text: 'mitmproxy', link: 'mitmproxy' },
             { text: 'mitmproxy (MuMu 12)', link: 'mitmproxy_mumu12' },
+            {
+              text: 'mitmproxy (MuMu 12 / Android 15)',
+              link: 'mitmproxy_mumu12_Android15',
+            },
             { text: 'Charles', link: 'charles' },
             { text: 'Quantumult X', link: 'quantumultx' },
             { text: '解码小工具', link: 'decoder' },
